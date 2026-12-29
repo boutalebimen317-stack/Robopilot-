@@ -132,9 +132,6 @@ Example results from one simulation:
   
 
 The actual and estimated trajectories are compared using the generated graph.
-### Trajectory Visualization
-
-![RoboPilot Trajectory](trajectory_plot.png)
 
 ### Trajectory Visualization
 
