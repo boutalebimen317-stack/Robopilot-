@@ -129,8 +129,12 @@ Example results from one simulation:
 - Heading estimation error: 0.037 rad
 - Telemetry samples: 45
 - Destination reached successfully
+  
 
 The actual and estimated trajectories are compared using the generated graph.
+### Trajectory Visualization
+
+![RoboPilot Trajectory](trajectory_plot.png)
 
 ## 10. Conclusion
 
