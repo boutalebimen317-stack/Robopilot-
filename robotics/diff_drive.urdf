@@ -1,0 +1,84 @@
+
+<?xml version="1.0"?>
+<robot name="robopilot">
+
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <box size="0.50 0.36 0.16"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0.25 0.35 0.85 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.50 0.36 0.16"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="5.0"/>
+      <inertia ixx="0.10" ixy="0" ixz="0"
+               iyy="0.15" iyz="0" izz="0.20"/>
+    </inertial>
+  </link>
+
+  <link name="left_wheel">
+    <visual>
+      <geometry>
+        <cylinder radius="0.10" length="0.05"/>
+      </geometry>
+      <origin rpy="1.5708 0 0"/>
+      <material name="black">
+        <color rgba="0.1 0.1 0.1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius="0.10" length="0.05"/>
+      </geometry>
+      <origin rpy="1.5708 0 0"/>
+    </collision>
+    <inertial>
+      <mass value="0.5"/>
+      <inertia ixx="0.005" ixy="0" ixz="0"
+               iyy="0.005" iyz="0" izz="0.005"/>
+    </inertial>
+  </link>
+
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="left_wheel"/>
+    <origin xyz="0 0.20 -0.05"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <link name="right_wheel">
+    <visual>
+      <geometry>
+        <cylinder radius="0.10" length="0.05"/>
+      </geometry>
+      <origin rpy="1.5708 0 0"/>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius="0.10" length="0.05"/>
+      </geometry>
+      <origin rpy="1.5708 0 0"/>
+    </collision>
+    <inertial>
+      <mass value="0.5"/>
+      <inertia ixx="0.005" ixy="0" ixz="0"
+               iyy="0.005" iyz="0" izz="0.005"/>
+    </inertial>
+  </link>
+
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="right_wheel"/>
+    <origin xyz="0 -0.20 -0.05"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+</robot>
