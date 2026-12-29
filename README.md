@@ -136,6 +136,10 @@ The actual and estimated trajectories are compared using the generated graph.
 
 ![RoboPilot Trajectory](trajectory_plot.png)
 
+### Trajectory Visualization
+
+![RoboPilot Trajectory](trajectory_plot.png)
+
 ## 10. Conclusion
 
 This project demonstrates the basic principles of autonomous mobile robotics, including robot simulation, differential-drive control, path planning, obstacle detection, odometry, and trajectory visualization.
